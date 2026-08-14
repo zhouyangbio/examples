@@ -23,3 +23,9 @@ docs/venv
 # development
 .vscode
 **/.DS_Store
+
+*.pth
+*.pt
+dataset/
+logs/
+__pycache__/
